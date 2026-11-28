@@ -9,7 +9,7 @@ description: Investigating sensitive information exposure mechanisms in agentic 
   <div class="hero-copy">
     <p class="eyebrow">BIM research / Causal red-teaming</p>
     <h1>{{ site.title | escape }}</h1>
-    <p class="hero-description">When BIM agents work across disciplines, what can a collaborator learn beyond their permissions? We study what a response reveals on its own, what several replies reveal together, and how to test which interactions caused the exposure.</p>
+    <p class="hero-description">{{ site.research_title | escape }}</p>
     <div class="actions">
       <a class="button" href="{{ '/statistics/' | relative_url }}">View preliminary results <span aria-hidden="true">↗</span></a>
       <a class="text-link" href="#research-framework">Explore the three research tasks <span aria-hidden="true">↓</span></a>

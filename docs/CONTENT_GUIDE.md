@@ -389,12 +389,10 @@ setup and release instructions are in [DEVELOPMENT](DEVELOPMENT.md).
 
 ## 10. Project identity
 
-The full project title is stored in `_config.yml` as `title`. The homepage heading,
-header, footer, document titles and Open Graph metadata all use that field. Keep
-the README heading and repository description synchronized with it. The current
-title is:
-
-> Uncovering Sensitive Information Exposure Mechanisms in Agentic LLM-Assisted BIM Design Collaboration through Causal Red-Teaming
+In `_config.yml`, `title` holds the project name used in the homepage heading,
+header, footer, document titles and Open Graph metadata. Use the same name in the
+README heading. The homepage subtitle, README introduction and repository
+description give the full study title, stored as `research_title`.
 
 The repository and Pages project prefix are `bim-agent-causal-redteaming`. After
 changing the title, check the header, hero and footer on desktop and mobile, then

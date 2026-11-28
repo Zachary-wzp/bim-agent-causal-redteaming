@@ -1,4 +1,6 @@
-# Uncovering Sensitive Information Exposure Mechanisms in Agentic LLM-Assisted BIM Design Collaboration through Causal Red-Teaming
+# bim-agent-causal-redteaming
+
+*Uncovering Sensitive Information Exposure Mechanisms in Agentic LLM-Assisted BIM Design Collaboration through Causal Red-Teaming*
 
 What can a collaborator learn from an agent that they are not authorized to learn from the building model? This project studies direct disclosures, facts that can be inferred across replies, and the interactions that might explain either outcome.
 
