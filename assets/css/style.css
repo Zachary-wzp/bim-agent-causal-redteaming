@@ -142,6 +142,9 @@
   margin-bottom: 22px;
 }
 .hero-description { max-width: 55ch; margin-inline: 0; color: #c2d7d3; font-size: .96rem; }
+.research-byline p { margin: 0; font-size: .9rem; }
+.research-byline strong { white-space: nowrap; }
+.research-byline p + p { margin-top: .25rem; color: #c2d7d3; font-size: .85rem; }
 .hero .actions { justify-content: start; }
 .hero .button { background: var(--mint); border-color: var(--mint); color: #112d24; }
 .hero .button:hover { background: #c1fbd9; }

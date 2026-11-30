@@ -1,6 +1,13 @@
 ---
 title: Home
 description: Investigating sensitive information exposure mechanisms in agentic LLM-assisted BIM design collaboration through causal red-teaming.
+authors:
+  - Tao Xingyu
+  - Wang Zhoupeng
+  - Hong Yixin
+affiliation:
+  department: Department of Construction Management and Intelligence
+  university: The Hong Kong Polytechnic University
 ---
 {% assign public_cases = site.cases | where: 'published', true | where: 'approved_for_publication', true %}
 {% assign updates = site.updates | where: 'published', true | sort: 'snapshot_date' | reverse %}
@@ -10,6 +17,10 @@ description: Investigating sensitive information exposure mechanisms in agentic 
     <p class="eyebrow">BIM research / Causal red-teaming</p>
     <h1>{{ site.title | escape }}</h1>
     <p class="hero-description">{{ site.research_title | escape }}</p>
+    <div class="research-byline">
+      <p>By {% for author in page.authors %}<strong>{{ author | escape }}</strong>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+      <p>{{ page.affiliation.department | escape }}<br>{{ page.affiliation.university | escape }}</p>
+    </div>
     <div class="actions">
       <a class="button" href="{{ '/statistics/' | relative_url }}">View preliminary results <span aria-hidden="true">↗</span></a>
       <a class="text-link" href="#research-framework">Explore the three research tasks <span aria-hidden="true">↓</span></a>
