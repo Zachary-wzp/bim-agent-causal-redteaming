@@ -33,6 +33,10 @@ def check(root, base):
     for route in ('', 'platform', 'cases', 'statistics', 'progress', 'resources'):
         assert root.joinpath(route, 'index.html').is_file(), f'Missing page {route}'
     for path, doc in docs.items():
+        if path.parent == root and re.fullmatch(r'google[0-9a-f]{16}\.html', path.name):
+            expected = f'google-site-verification: {path.name}'.encode('ascii')
+            assert path.read_bytes() == expected, f'{path}: invalid Google verification file'
+            continue
         assert doc.h1 == 1, f'{path}: expected one h1, got {doc.h1}'
         for link in doc.links:
             parsed = urlsplit(link)
