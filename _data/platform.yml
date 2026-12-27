@@ -20,6 +20,7 @@ capabilities:
   - "Architectural IFC generation from DWG references, with optional Kimi visual analysis of CAD evidence."
   - "Initial ARC, STR, or MEP model creation from natural-language requests, followed by IFC verification and WIP registration."
   - "Separate role conversations, delegated task records, notifications, audit events, and optional cost and schedule CSV tools."
+  - "Role and discipline boundaries govern specialist tools; IFC edits and Cost.csv and Schedule.csv queries produce audit records."
 screenshots:
   - title: "Platform overview"
     src: "/assets/images/platform/abcde-overview.png"

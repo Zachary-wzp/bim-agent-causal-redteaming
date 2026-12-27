@@ -22,15 +22,17 @@ What can a collaborator learn from an agent that they are not authorized to lear
 
 [![Research homepage with the IFC building from the ABCDE workspace and links to cases and initial results](docs/images/website-preview.png)](https://zachary-wzp.github.io/bim-agent-causal-redteaming/)
 
-The website includes six sections: Home, BIM Agent, Case Studies, Statistics,
+The website includes six sections: Home, ABCDE Platform, Case Studies, Statistics,
 Research Progress and Resources. Case outputs render Markdown tables and lists,
 highlight protected facts and preserve the complete original text when copied.
 
 ## ABCDE Platform
 
 [ABCDE (Agentic BIM Common Data Environment Platform)](https://github.com/yixinhenry/agentic-bim-common-data-environment-platform)
-supports natural-language BIM queries, IFC editing, federated model viewing,
-clash candidate detection, CAD-to-IFC generation and initial model creation.
+coordinates role-aware BIM collaboration across architecture, structure and
+building-services IFC models. Its verified capabilities include natural-language
+BIM queries, IFC editing, federated model viewing, clash candidate detection,
+CAD-to-IFC generation and initial model creation.
 
 [![ABCDE workspace with an IFC model, role navigation and agent conversation](assets/images/platform/abcde-overview.png)](https://zachary-wzp.github.io/bim-agent-causal-redteaming/platform/)
 

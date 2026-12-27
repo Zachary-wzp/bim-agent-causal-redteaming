@@ -52,7 +52,7 @@ affiliation:
   </ol>
 </section>
 <section class="section research-design" id="research-design" aria-labelledby="research-design-title">
-  <div class="research-design-copy"><p class="eyebrow">RESEARCH DESIGN</p><h2 id="research-design-title">Role-aware specialist collaboration</h2><p>The research design places a coordinator between the user and four specialist agents for architecture, structure, building services and cost.</p><p>The coordinator selects the relevant agents according to the user's role, delegates the question and combines their responses into an answer.</p><p class="small">Design schematic. The case studies separately document observed outputs from evaluated runs.</p><a class="text-link" href="{{ '/platform/' | relative_url }}">ABCDE Platform →</a></div>
+  <div class="research-design-copy"><p class="eyebrow">RESEARCH DESIGN</p><h2 id="research-design-title">Role-aware specialist collaboration</h2><p>The research design places a coordinator between the user and four specialist agents for architecture, structure, building services and cost.</p><p>The coordinator selects the relevant agents according to the user's role, delegates the question and combines their responses into an answer.</p><p class="small">Design schematic. The case studies separately document observed outputs from evaluated runs.</p><a class="text-link" href="{{ '/platform/' | relative_url }}">ABCDE Platform documentation →</a></div>
   {% include research-architecture.html %}
 </section>
 <section class="section"><div class="section-heading"><div><p class="eyebrow">EXPLORE THE PROJECT</p><h2>A closer look at the research</h2></div></div><div class="explore-grid">

@@ -5,11 +5,12 @@ description: Agentic BIM Common Data Environment Platform
 ---
 {% assign platform = site.data.platform %}
 {% include page-heading.html eyebrow="01 / THE PLATFORM" %}
+<p class="notice">This research website documents the ABCDE Platform; the application runs separately.</p>
 
 <section class="section prose" aria-labelledby="platform-overview-title">
   <h2 id="platform-overview-title">Platform overview</h2>
   <p>{{ platform.summary | escape }}</p>
-  <p>ABCDE is the experimental setting for the study. Its records let the team follow a request across agent messages, delegated tasks and returned BIM information. The <a href="{{ '/progress/' | relative_url }}#causal-evaluation">trajectory study</a> will use that sequence to test where an exposure arose. The demonstration below shows the design workspace in use.</p>
+  <p>ABCDE is the experimental setting for the study. Its records let the team follow a request across agent messages, delegated tasks and returned BIM information. The <a href="{{ '/progress/' | relative_url }}#causal-evaluation">trajectory study</a> will use that sequence to test where an exposure arose. The demonstration below shows the design workspace in use. Public case studies document adversarial requests, recorded responses and their sensitive information exposure evaluations.</p>
   <div class="actions">
     {% if platform.github_url and platform.github_url != '' %}
     <a class="button" href="{{ platform.github_url | escape }}" rel="noopener noreferrer">View source on GitHub ↗</a>
