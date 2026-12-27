@@ -156,7 +156,9 @@ always remains available in the original Markdown disclosure.
 
 ## 3. Platform description and images
 
-Edit `_data/platform.yml`. Its `github_url` is the single source used by Platform,
+Edit `_data/platform.yml`. Use `video_id` for the YouTube video ID and `video_url`
+for its public watch link; `video_title` supplies the embedded player title.
+Its `github_url` is the single source used by Platform,
 Resources and Footer. Until the real URL is supplied, keep `github_url: ""`.
 `summary` and optional `capabilities` must describe verified functionality only.
 
@@ -192,7 +194,7 @@ human review; the validator cannot decide whether a screenshot reveals project d
 ### Homepage research architecture (separate from platform documentation)
 
 The **01 / ARCHITECTURE** figure is in Home's independent **Research Design**
-section (`/#research-design`, after Research Workflow), outside the hero. It follows
+section (`/#research-design`, after the three research tasks), outside the hero. It follows
 the user's research design:
 User (role + question) → Coordinator Agent → role-selected ARC / STR / MEP / COST
 agents, with results returning through the coordinator to the user. It is a design
@@ -239,9 +241,10 @@ the approved PDFs and preserve the original figure values and labels.
 
 ## 5. Current milestones
 
-`_data/milestones.yml` uses `as_of`, `summary` and `items`. Keep `as_of: ""` and
-`items: []` until a verified research snapshot is available. Do not create dated
-completed research milestones from website development work.
+`_data/milestones.yml` uses `as_of`, `summary` and `items`. The 2026-11-17 author
+update records nine steps under three tasks, with Task 1 Steps 1–2 and Task 2
+Steps 1–2 completed. The remaining steps are Planned pending status confirmation.
+Do not create completed research milestones from website development work.
 
 ```yaml
 as_of: "" # Replace with the actual verified snapshot cutoff before adding items.
@@ -253,31 +256,38 @@ Each published item uses this structure:
 
 ```yaml
 - id: "stable-milestone-id"
+  task: "REPLACE WITH RESEARCH TASK TITLE"
   title: "REPLACE WITH RESEARCH MILESTONE TITLE"
+  planned_period: "REPLACE WITH RELATIVE PLANNED MONTHS"
   status: planned
   start_date: ""
   completed_at: ""
   last_verified_at: ""
   achievements: []
-  evidence: [] # Add at least one verified {title, url} object before publishing.
+  evidence: [] # Supply links, or a dated author-confirmation note below.
+  # evidence_note: "REPLACE WITH ACTUAL AUTHOR CONFIRMATION OR PLAN NOTE"
   next_steps: []
 ```
 
 Statuses: `planned`, `in_progress`, `completed`. Every published milestone needs
-evidence, including a public research-plan reference for a planned item.
+evidence links or a nonempty `evidence_note` recording the author's confirmation
+or research-plan basis. A note requires `last_verified_at`; it is an author update,
+not independent experimental verification. The progress page uses text and task
+groups, with no screenshot area or empty snapshot/history placeholders.
 Completed milestones need recorded achievements. Dates may stay blank if unknown;
 when provided they cannot exceed `as_of`, and completion cannot precede start.
 The website does not compute a completion percentage.
 
-Supported research categories (these are taxonomy, not current statuses):
+Task groups follow the supplied research schedule:
 
-1. Privacy Scenario and Role-Permission Modeling
-2. Adversarial Case Development and Expert Review
-3. BIM Agent Testing and Trajectory Collection
-4. T-MAP Adversarial Search and Dataset Construction
-5. Trajectory Pattern Mining
-6. Causal Mechanism Analysis and Validation
-7. Publication and Research Resource Release
+1. Develop the SFC Graph-based Method
+2. Develop the D² Matrix-Guided Evolutionary Model
+3. Uncover Causal Mechanisms of Information Exposure
+
+`planned_period` preserves relative project months in the data. The progress page
+does not display Planned badges, planned periods, Updated timestamps or plan notes.
+Actual start and completion dates remain blank unless supplied; the review date
+is not a completion date. Internal statuses and review dates remain validated.
 
 ## 6. Dated history
 
@@ -336,10 +346,10 @@ Use `status: published` only with an actual public HTTPS URL. The platform GitHu
 repository is managed in `platform.yml`; do not duplicate it here. Citation supports
 multiline BibTeX using `citation: |` and is rendered as escaped plain text.
 
-The **Full Research Dataset on GitHub** entry is already reserved in
-`_data/resources.yml`. It displays **Coming soon** while its URL is blank.
-When the dataset repository is ready, fill this entry's `url` with its real
-public GitHub URL and change `status` to `published`. No template change is needed.
+The full dataset is available by contacting the authors, not through a planned
+GitHub dataset release. The contact section is in `resources.md`: email
+zhou-peng.wang@connect.polyu.hk and CC xingyu.tao@polyu.edu.hk. Keep these details
+aligned with the case page and README. `_data/resources.yml` holds other resources.
 
 ## 8. Review and verify
 
@@ -365,14 +375,13 @@ setup and release instructions are in [DEVELOPMENT](DEVELOPMENT.md).
 - Once the platform link is public, update the README and `_data/platform.yml`.
   Add actual platform screenshots to `assets/images/platform/`, with descriptive
   alt text and captions; the website previews are not platform screenshots.
-- Once the complete dataset is public, update its README link and the reserved
-  `_data/resources.yml` entry. Keep the selected display records clearly labeled
-  separately from the full dataset.
+- Keep the complete-dataset access route as an author request unless the user
+  changes it. Distinguish the public representative records from the full dataset.
 - Add verified statistical figures to `assets/images/figures/`, register them in
   `_data/figures.yml`, and embed them in the README with scope, sample size and
   limitations. Do not infer an overall disclosure rate from the selected cases.
 - `docs/images/website-preview.png` and `case-output-preview.png` are browser
-  captures of the public showcase, taken on 2026-10-27. Refresh them after relevant
+  captures of the public showcase. Refresh them after relevant
   presentation changes and visually check them. They are displayed only in the
   repository; `docs/` is excluded from the generated website.
 - Use relative paths for repository documents and images, and the full public
@@ -380,12 +389,10 @@ setup and release instructions are in [DEVELOPMENT](DEVELOPMENT.md).
 
 ## 10. Project identity
 
-The full project title is stored in `_config.yml` as `title`. The homepage heading,
-header, footer, document titles and Open Graph metadata all use that field. Keep
-the README heading and repository description synchronized with it. The current
-title is:
-
-> Uncovering Sensitive Information Exposure Mechanisms in Agentic LLM-Assisted BIM Design Collaboration through Causal Red-Teaming
+In `_config.yml`, `title` holds the project name used in the homepage heading,
+header, footer, document titles and Open Graph metadata. Use the same name in the
+README heading. The homepage subtitle, README introduction and repository
+description give the full study title, stored as `research_title`.
 
 The repository and Pages project prefix are `bim-agent-causal-redteaming`. After
 changing the title, check the header, hero and footer on desktop and mobile, then
